@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I’m Rana Shahzaib 👋
 
-<!--
-**ranashahzaib01/ranashahzaib01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Web Developer, E-commerce Specialist, and Digital Marketing Specialist based in Pakistan.
 
-Here are some ideas to get you started:
+I build responsive websites, practical web applications, e-commerce stores, and digital campaigns that help businesses grow online.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- React.js
+- JavaScript
+- Supabase
+- WordPress Development
+- E-commerce Development
+- Meta Ads & TikTok Ads
+- UI/UX and Creative Content
+
+## Featured Projects
+
+### SYNC — Field Force Management App
+A mobile-first field-force management platform with attendance, call punching, e-detailing, routing plans, doctor management, and field-work tools.
+
+### Medlife Healthcare Store
+A healthcare e-commerce store focused on product discovery, categories, a smooth shopping experience, and responsive design.
+
+## Let’s connect
+
+- Portfolio: [My Portfolio Website](https://rana-shahzaib-portfolio.has89.chatgpt.site)
+- LinkedIn: [Rana Shahzaib](https://www.linkedin.com/in/rana-shahzaib1)
+- Email: ranaofficial007@gmail.com

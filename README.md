@@ -24,6 +24,5 @@ A healthcare e-commerce store focused on product discovery, categories, a smooth
 
 ## Let’s connect
 
-- Portfolio: [My Portfolio Website](https://rana-shahzaib-portfolio.has89.chatgpt.site)
 - LinkedIn: [Rana Shahzaib](https://www.linkedin.com/in/rana-shahzaib1)
 - Email: ranaofficial007@gmail.com
